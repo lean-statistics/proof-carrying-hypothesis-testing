@@ -1,4 +1,4 @@
-# Proof-carrying hypothesis testing: certified statistical inference by AI
+# Proof-carrying hypothesis testing: certified statistical inference with AI
 
 Patrick Rubin-Delanchy and Andrew Jones, University of Edinburgh.
 
